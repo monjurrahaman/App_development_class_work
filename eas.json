@@ -1,0 +1,13 @@
+ {
+    "build": {
+        "production": {
+            "releaseChannel": "production",
+            "android": {
+                "buildType": "apk"
+            },
+            "env": {
+                "EXPO_NO_DEBUG": "true"
+            }
+        }
+    }
+ }
